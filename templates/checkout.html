@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Checkout</h2>
+{% if success %}
+    <p>✅ Thank you for your purchase! Total: ${{ total }}</p>
+{% else %}
+    <p>Total to Pay: ${{ total }}</p>
+    <form method="POST">
+        <button type="submit">Pay Now</button>
+    </form>
+{% endif %}
+{% endblock %}
